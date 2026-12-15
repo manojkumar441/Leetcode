@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T07:32:10.145Z",
+  "updatedAt": "2026-12-15T07:33:00.081Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "0002-add-two-numbers/0002-add-two-numbers.py",
           "sha": "eae306ebdc5a13231cf3f17122110297eca6b5c2",
           "lastSyncedAt": "2026-12-15T07:23:57.908Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "0009-palindrome-number/",
+      "readmePath": "0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0009-palindrome-number.js",
+          "path": "0009-palindrome-number/0009-palindrome-number.js",
+          "sha": "fd43364c1695525e1b6f7484d7f8b4f9680b24a0",
+          "lastSyncedAt": "2026-12-15T07:33:00.081Z"
         }
       ]
     },
