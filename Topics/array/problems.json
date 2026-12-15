@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T07:28:18.551Z",
+  "updatedAt": "2026-12-15T07:28:26.361Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.js",
           "sha": "20e69a44952d6a77dcec12967a41e44474e1f448",
           "lastSyncedAt": "2026-12-15T07:27:05.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0026-remove-duplicates-from-sorted-array.js",
+          "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.js",
+          "sha": "43d7b1d0eeabbae23a870ada53eb6b92bcf3608b",
+          "lastSyncedAt": "2026-12-15T07:28:26.361Z"
         }
       ]
     },
