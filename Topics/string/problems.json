@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T07:25:55.763Z",
+  "updatedAt": "2026-12-15T07:26:18.280Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "68f29698f11bc43646646dfa987ae3877eaee83a",
           "lastSyncedAt": "2026-12-15T07:25:45.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "problemName": "2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "folderPath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "readmePath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.py",
+          "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.py",
+          "sha": "fa1321fccb50b22b4dbdf33c4d95a6ae426dcbcb",
+          "lastSyncedAt": "2026-12-15T07:26:18.280Z"
         }
       ]
     }
