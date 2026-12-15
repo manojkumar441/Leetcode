@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T07:24:34.005Z",
+  "updatedAt": "2026-12-15T07:26:52.091Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.py",
           "sha": "87e35c04ca0347b4933806fdb31dbd8c11f4c7ae",
           "lastSyncedAt": "2026-12-15T07:24:34.005Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3736",
+      "title": "Minimum Moves to Equal Array Elements III",
+      "slug": "minimum-moves-to-equal-array-elements-iii",
+      "problemName": "3736-minimum-moves-to-equal-array-elements-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/",
+      "folderPath": "3736-minimum-moves-to-equal-array-elements-iii/",
+      "readmePath": "3736-minimum-moves-to-equal-array-elements-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3736-minimum-moves-to-equal-array-elements-iii.js",
+          "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.js",
+          "sha": "7c2a8478ff5972da0b695cd9768361d741011be1",
+          "lastSyncedAt": "2026-12-15T07:26:52.091Z"
         }
       ]
     }
