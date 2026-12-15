@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bracket-sequences",
+    "name": "Bracket Sequences",
+    "tagId": "122055"
+  },
+  "updatedAt": "2026-12-15T07:31:40.046Z",
+  "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "0020-valid-parentheses/",
+      "readmePath": "0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0020-valid-parentheses.js",
+          "path": "0020-valid-parentheses/0020-valid-parentheses.js",
+          "sha": "b4183b0e1056e5994b75d02a7edbd66840d22eaa",
+          "lastSyncedAt": "2026-12-15T07:31:40.046Z"
+        }
+      ]
+    }
+  ]
+}
