@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-15T07:29:55.381Z",
+  "updatedAt": "2026-12-15T07:30:44.818Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.py",
           "sha": "84376fd31777fd97754ba57f8f8e11d852f1a6c8",
           "lastSyncedAt": "2026-12-15T07:28:06.959Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "problemName": "1929-concatenation-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+      "folderPath": "1929-concatenation-of-array/",
+      "readmePath": "1929-concatenation-of-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1929-concatenation-of-array.js",
+          "path": "1929-concatenation-of-array/1929-concatenation-of-array.js",
+          "sha": "a7b8d090367848efabc236160bb781f8400286a7",
+          "lastSyncedAt": "2026-12-15T07:30:44.818Z"
         }
       ]
     },
