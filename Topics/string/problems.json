@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T07:27:05.316Z",
+  "updatedAt": "2026-12-15T07:27:29.346Z",
   "problems": [
     {
       "frontendId": "3",
@@ -184,6 +184,26 @@
           "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.py",
           "sha": "fa1321fccb50b22b4dbdf33c4d95a6ae426dcbcb",
           "lastSyncedAt": "2026-12-15T07:26:18.280Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2710",
+      "title": "Remove Trailing Zeros From a String",
+      "slug": "remove-trailing-zeros-from-a-string",
+      "problemName": "2710-remove-trailing-zeros-from-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-trailing-zeros-from-a-string/",
+      "folderPath": "2710-remove-trailing-zeros-from-a-string/",
+      "readmePath": "2710-remove-trailing-zeros-from-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2710-remove-trailing-zeros-from-a-string.js",
+          "path": "2710-remove-trailing-zeros-from-a-string/2710-remove-trailing-zeros-from-a-string.js",
+          "sha": "ef8a537494efebd2aa5d13613d0964221c1babf2",
+          "lastSyncedAt": "2026-12-15T07:27:29.346Z"
         }
       ]
     }
