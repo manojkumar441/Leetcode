@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T07:28:06.959Z",
+  "updatedAt": "2026-12-15T07:28:18.551Z",
   "problems": [
     {
       "frontendId": "11",
@@ -284,6 +284,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.py",
           "sha": "6e55c991471fe741fd4cba09b2e242302969d682",
           "lastSyncedAt": "2026-12-15T07:26:25.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1572-matrix-diagonal-sum.py",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
+          "sha": "c0a4b371267377fc2950b5015787060bc395a50a",
+          "lastSyncedAt": "2026-12-15T07:28:18.551Z"
         }
       ]
     },
