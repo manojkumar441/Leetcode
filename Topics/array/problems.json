@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T07:26:25.164Z",
+  "updatedAt": "2026-12-15T07:26:37.355Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.py",
           "sha": "bd1ab5c3a0d3048893887eb1dc6a8c20d04e3bff",
           "lastSyncedAt": "2026-12-15T07:25:34.148Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "0027-remove-element/",
+      "readmePath": "0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "0027-remove-element/0027-remove-element.py",
+          "sha": "7ff8cc42eb2a4d1827b944cc9f1a83f0723bf83c",
+          "lastSyncedAt": "2026-12-15T07:26:37.355Z"
         }
       ]
     },
