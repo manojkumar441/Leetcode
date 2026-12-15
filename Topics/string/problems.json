@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T07:29:33.449Z",
+  "updatedAt": "2026-12-15T07:29:45.094Z",
   "problems": [
     {
       "frontendId": "3",
@@ -144,6 +144,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.py",
           "sha": "ab455209a5c4e054ebe9ee6eff897787ece471a9",
           "lastSyncedAt": "2026-12-15T07:26:45.220Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "0389-find-the-difference/",
+      "readmePath": "0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0389-find-the-difference.js",
+          "path": "0389-find-the-difference/0389-find-the-difference.js",
+          "sha": "955c2869bbe7394375bc45cc5ec21346ed0a8c34",
+          "lastSyncedAt": "2026-12-15T07:29:45.094Z"
         }
       ]
     },
