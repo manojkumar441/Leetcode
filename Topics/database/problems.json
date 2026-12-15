@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T07:22:46.486Z",
+  "updatedAt": "2026-12-15T07:22:51.861Z",
   "problems": [
     {
       "frontendId": "197",
@@ -24,6 +24,26 @@
           "path": "0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "92bddb693ed09501a73fb7acb8287023b6abf63d",
           "lastSyncedAt": "2026-12-15T07:22:02.243Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "584",
+      "title": "Find Customer Referee",
+      "slug": "find-customer-referee",
+      "problemName": "0584-find-customer-referee",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-customer-referee/",
+      "folderPath": "0584-find-customer-referee/",
+      "readmePath": "0584-find-customer-referee/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0584-find-customer-referee.sql",
+          "path": "0584-find-customer-referee/0584-find-customer-referee.sql",
+          "sha": "0e2cf9cdfdd293501c5de21348295d7b8fa59757",
+          "lastSyncedAt": "2026-12-15T07:22:51.861Z"
         }
       ]
     },
