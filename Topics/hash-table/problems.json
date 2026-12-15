@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T07:32:34.693Z",
+  "updatedAt": "2026-12-15T07:32:42.902Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "68f29698f11bc43646646dfa987ae3877eaee83a",
           "lastSyncedAt": "2026-12-15T07:25:45.527Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0442-find-all-duplicates-in-an-array.js",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.js",
+          "sha": "5f60605c482cb9c94733500a93bf74bc54ef2399",
+          "lastSyncedAt": "2026-12-15T07:32:42.902Z"
         }
       ]
     },
