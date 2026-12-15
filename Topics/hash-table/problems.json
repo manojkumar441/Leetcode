@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T07:28:59.636Z",
+  "updatedAt": "2026-12-15T07:29:33.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "86cec60204dd9937f1a60fd8f5cabe8a48d4bfd3",
           "lastSyncedAt": "2026-12-15T07:24:54.513Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0049-group-anagrams.js",
+          "path": "0049-group-anagrams/0049-group-anagrams.js",
+          "sha": "ecdbac2982a984ce95ca3471a705b89bba368b8f",
+          "lastSyncedAt": "2026-12-15T07:29:33.449Z"
         }
       ]
     },
