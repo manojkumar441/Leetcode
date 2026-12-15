@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T07:32:51.974Z",
+  "updatedAt": "2026-12-15T07:33:06.321Z",
   "problems": [
     {
       "frontendId": "11",
@@ -144,6 +144,26 @@
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.js",
           "sha": "db5863f2db858447d3398c74f35648ddfc06ffae",
           "lastSyncedAt": "2026-12-15T07:24:22.727Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "0283-move-zeroes/",
+      "readmePath": "0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0283-move-zeroes.js",
+          "path": "0283-move-zeroes/0283-move-zeroes.js",
+          "sha": "28518a7ed99e0a366bcaa692f0bbbfbe6dc88df2",
+          "lastSyncedAt": "2026-12-15T07:33:06.321Z"
         }
       ]
     },
