@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-15T07:29:45.094Z",
+  "updatedAt": "2026-12-15T07:30:17.676Z",
   "problems": [
     {
       "frontendId": "49",
@@ -124,6 +124,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.py",
           "sha": "c196a8273e08c58e94a3d90d9685ad97412aa955",
           "lastSyncedAt": "2026-12-15T07:27:50.070Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "0977-squares-of-a-sorted-array/",
+      "readmePath": "0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0977-squares-of-a-sorted-array.py",
+          "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.py",
+          "sha": "b13ef4fbdb3058c6ae76d0f8cc04488bd1718c3f",
+          "lastSyncedAt": "2026-12-15T07:30:17.676Z"
         }
       ]
     },
