@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T07:29:11.991Z",
+  "updatedAt": "2026-12-15T07:29:33.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0027-remove-element/0027-remove-element.py",
           "sha": "7ff8cc42eb2a4d1827b944cc9f1a83f0723bf83c",
           "lastSyncedAt": "2026-12-15T07:26:37.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0049-group-anagrams.js",
+          "path": "0049-group-anagrams/0049-group-anagrams.js",
+          "sha": "ecdbac2982a984ce95ca3471a705b89bba368b8f",
+          "lastSyncedAt": "2026-12-15T07:29:33.449Z"
         }
       ]
     },
