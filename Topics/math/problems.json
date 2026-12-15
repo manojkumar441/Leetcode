@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T07:33:14.788Z",
+  "updatedAt": "2026-12-15T07:33:39.053Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0067-add-binary/0067-add-binary.js",
           "sha": "15745abbbc9eae4d3088e9e3557fc04c384bce02",
           "lastSyncedAt": "2026-12-15T07:29:20.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0189-rotate-array.py",
+          "path": "0189-rotate-array/0189-rotate-array.py",
+          "sha": "79d3c34eafa9e91b3142e3eedc9e662be361beb4",
+          "lastSyncedAt": "2026-12-15T07:33:39.053Z"
         }
       ]
     },
