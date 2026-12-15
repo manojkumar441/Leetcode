@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-15T07:28:06.959Z",
+  "updatedAt": "2026-12-15T07:28:18.551Z",
   "problems": [
     {
       "frontendId": "867",
@@ -24,6 +24,26 @@
           "path": "0867-transpose-matrix/0867-transpose-matrix.py",
           "sha": "84376fd31777fd97754ba57f8f8e11d852f1a6c8",
           "lastSyncedAt": "2026-12-15T07:28:06.959Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1572-matrix-diagonal-sum.py",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
+          "sha": "c0a4b371267377fc2950b5015787060bc395a50a",
+          "lastSyncedAt": "2026-12-15T07:28:18.551Z"
         }
       ]
     }
