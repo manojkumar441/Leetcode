@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-15T07:33:20.680Z",
+  "updatedAt": "2026-12-15T07:33:30.044Z",
   "problems": [
     {
       "frontendId": "11",
@@ -244,6 +244,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.py",
           "sha": "6e55c991471fe741fd4cba09b2e242302969d682",
           "lastSyncedAt": "2026-12-15T07:26:25.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "2149-rearrange-array-elements-by-sign/",
+      "readmePath": "2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2149-rearrange-array-elements-by-sign.js",
+          "path": "2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.js",
+          "sha": "88486cc344ab1bbfc24f749a2b940e091440cc6e",
+          "lastSyncedAt": "2026-12-15T07:33:30.044Z"
         }
       ]
     },
