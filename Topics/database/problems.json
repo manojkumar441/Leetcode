@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T07:23:22.538Z",
+  "updatedAt": "2026-12-15T07:23:27.856Z",
   "problems": [
     {
       "frontendId": "175",
@@ -104,6 +104,26 @@
           "path": "0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "92bddb693ed09501a73fb7acb8287023b6abf63d",
           "lastSyncedAt": "2026-12-15T07:22:02.243Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "577",
+      "title": "Employee Bonus",
+      "slug": "employee-bonus",
+      "problemName": "0577-employee-bonus",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employee-bonus/",
+      "folderPath": "0577-employee-bonus/",
+      "readmePath": "0577-employee-bonus/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0577-employee-bonus.sql",
+          "path": "0577-employee-bonus/0577-employee-bonus.sql",
+          "sha": "1cf540291cf679991c6413aafc8a0f9342ffcf8c",
+          "lastSyncedAt": "2026-12-15T07:23:27.856Z"
         }
       ]
     },
