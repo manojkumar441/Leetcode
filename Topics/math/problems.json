@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T07:31:16.898Z",
+  "updatedAt": "2026-12-15T07:31:52.913Z",
   "problems": [
     {
       "frontendId": "2",
@@ -224,6 +224,26 @@
           "path": "3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.js",
           "sha": "175ea5d1a638aea28d5d1c36ad676d0d63f33b3b",
           "lastSyncedAt": "2026-12-15T07:30:26.659Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3875",
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "problemName": "3875-construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-i/",
+      "folderPath": "3875-construct-uniform-parity-array-i/",
+      "readmePath": "3875-construct-uniform-parity-array-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3875-construct-uniform-parity-array-i.js",
+          "path": "3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.js",
+          "sha": "f73421578a9a624122a07ddd10422e63ff05fe4e",
+          "lastSyncedAt": "2026-12-15T07:31:52.913Z"
         }
       ]
     }
