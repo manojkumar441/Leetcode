@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T07:22:02.243Z",
+  "updatedAt": "2026-12-15T07:22:09.438Z",
   "problems": [
     {
       "frontendId": "197",
@@ -24,6 +24,26 @@
           "path": "0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "92bddb693ed09501a73fb7acb8287023b6abf63d",
           "lastSyncedAt": "2026-12-15T07:22:02.243Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1068",
+      "title": "Product Sales Analysis I",
+      "slug": "product-sales-analysis-i",
+      "problemName": "1068-product-sales-analysis-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/product-sales-analysis-i/",
+      "folderPath": "1068-product-sales-analysis-i/",
+      "readmePath": "1068-product-sales-analysis-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1068-product-sales-analysis-i.sql",
+          "path": "1068-product-sales-analysis-i/1068-product-sales-analysis-i.sql",
+          "sha": "b1fb872770ca446472b763d67d0ad82ca591aa75",
+          "lastSyncedAt": "2026-12-15T07:22:09.438Z"
         }
       ]
     }
