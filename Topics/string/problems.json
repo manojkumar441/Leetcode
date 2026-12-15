@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T07:32:00.611Z",
+  "updatedAt": "2026-12-15T07:32:51.974Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.py",
           "sha": "bfcf84080fce00ee5bbd14168f9bbacbcc90ad15",
           "lastSyncedAt": "2026-12-15T07:31:05.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0344-reverse-string.js",
+          "path": "0344-reverse-string/0344-reverse-string.js",
+          "sha": "7d44e9ec50013365b142ace33d4daba46f20ef98",
+          "lastSyncedAt": "2026-12-15T07:32:51.974Z"
         }
       ]
     },
