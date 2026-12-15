@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-15T07:24:34.005Z",
+  "updatedAt": "2026-12-15T07:28:06.959Z",
   "problems": [
     {
       "frontendId": "412",
@@ -24,6 +24,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.py",
           "sha": "87e35c04ca0347b4933806fdb31dbd8c11f4c7ae",
           "lastSyncedAt": "2026-12-15T07:24:34.005Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "0867-transpose-matrix/",
+      "readmePath": "0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0867-transpose-matrix.py",
+          "path": "0867-transpose-matrix/0867-transpose-matrix.py",
+          "sha": "84376fd31777fd97754ba57f8f8e11d852f1a6c8",
+          "lastSyncedAt": "2026-12-15T07:28:06.959Z"
         }
       ]
     }
