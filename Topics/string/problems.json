@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-15T07:29:20.099Z",
+  "updatedAt": "2026-12-15T07:29:33.449Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.py",
           "sha": "066c9005c5e46b75dd7781a3d4fc71fe09439765",
           "lastSyncedAt": "2026-12-15T07:23:32.681Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "0049-group-anagrams/",
+      "readmePath": "0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0049-group-anagrams.js",
+          "path": "0049-group-anagrams/0049-group-anagrams.js",
+          "sha": "ecdbac2982a984ce95ca3471a705b89bba368b8f",
+          "lastSyncedAt": "2026-12-15T07:29:33.449Z"
         }
       ]
     },
