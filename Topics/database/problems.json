@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T07:22:57.105Z",
+  "updatedAt": "2026-12-15T07:23:01.993Z",
   "problems": [
     {
       "frontendId": "181",
@@ -184,6 +184,26 @@
           "path": "1683-invalid-tweets/1683-invalid-tweets.sql",
           "sha": "65b9f413fc5aed5db0083dfec8a65d67825d4b0c",
           "lastSyncedAt": "2026-12-15T07:22:36.199Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1757",
+      "title": "Recyclable and Low Fat Products",
+      "slug": "recyclable-and-low-fat-products",
+      "problemName": "1757-recyclable-and-low-fat-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+      "folderPath": "1757-recyclable-and-low-fat-products/",
+      "readmePath": "1757-recyclable-and-low-fat-products/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1757-recyclable-and-low-fat-products.sql",
+          "path": "1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
+          "sha": "d31172cb166506e3b984c47de6912a221785e38c",
+          "lastSyncedAt": "2026-12-15T07:23:01.993Z"
         }
       ]
     }
