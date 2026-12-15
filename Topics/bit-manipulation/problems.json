@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-15T07:25:10.684Z",
+  "updatedAt": "2026-12-15T07:29:20.099Z",
   "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0067-add-binary.js",
+          "path": "0067-add-binary/0067-add-binary.js",
+          "sha": "15745abbbc9eae4d3088e9e3557fc04c384bce02",
+          "lastSyncedAt": "2026-12-15T07:29:20.099Z"
+        }
+      ]
+    },
     {
       "frontendId": "136",
       "title": "Single Number",
