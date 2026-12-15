@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-15T07:30:02.117Z",
+  "updatedAt": "2026-12-15T07:30:52.358Z",
   "problems": [
     {
       "frontendId": "167",
@@ -24,6 +24,26 @@
           "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.js",
           "sha": "db5863f2db858447d3398c74f35648ddfc06ffae",
           "lastSyncedAt": "2026-12-15T07:24:22.727Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0704-binary-search.js",
+          "path": "0704-binary-search/0704-binary-search.js",
+          "sha": "711e7747906aea142d6bf2e52a926776b95d8d7a",
+          "lastSyncedAt": "2026-12-15T07:30:52.358Z"
         }
       ]
     },
