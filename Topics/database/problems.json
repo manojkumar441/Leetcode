@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-15T07:25:18.411Z",
+  "updatedAt": "2026-12-15T07:26:59.685Z",
   "problems": [
     {
       "frontendId": "175",
@@ -24,6 +24,26 @@
           "path": "0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "ff8f4706aba3321fd63467421bc24694d5f2adbe",
           "lastSyncedAt": "2026-12-15T07:23:11.563Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "problemName": "0176-second-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+      "folderPath": "0176-second-highest-salary/",
+      "readmePath": "0176-second-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0176-second-highest-salary.sql",
+          "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
+          "sha": "640f243b6ccc86cee8fc3917fc4f05fb41cd9c13",
+          "lastSyncedAt": "2026-12-15T07:26:59.685Z"
         }
       ]
     },
