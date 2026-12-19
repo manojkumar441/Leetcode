@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-18T04:01:14.826Z",
+  "updatedAt": "2026-12-19T03:53:29.114Z",
   "problems": [
     {
       "frontendId": "20",
@@ -52,6 +52,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "446e3e1fa9cae03af76f2f400e4ab485e0db36f6",
           "lastSyncedAt": "2026-12-17T04:03:42.834Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0155-min-stack.py",
+          "path": "0155-min-stack/0155-min-stack.py",
+          "sha": "45f2236becdebe0c94e41fb141c1fdefc22f3184",
+          "lastSyncedAt": "2026-12-19T03:53:29.114Z"
         }
       ]
     }
