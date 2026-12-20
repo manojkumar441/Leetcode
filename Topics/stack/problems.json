@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-19T03:53:29.114Z",
+  "updatedAt": "2026-12-20T06:44:22.390Z",
   "problems": [
     {
       "frontendId": "20",
@@ -52,6 +52,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "446e3e1fa9cae03af76f2f400e4ab485e0db36f6",
           "lastSyncedAt": "2026-12-17T04:03:42.834Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "problemName": "0150-evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "folderPath": "0150-evaluate-reverse-polish-notation/",
+      "readmePath": "0150-evaluate-reverse-polish-notation/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0150-evaluate-reverse-polish-notation.py",
+          "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.py",
+          "sha": "a7190b8e02fde3928163f1c8f4d06cb74504dfdf",
+          "lastSyncedAt": "2026-12-20T06:44:22.390Z"
         }
       ]
     },
