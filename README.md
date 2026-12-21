@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 92 | 72 | 19 | 1 |
+| 94 | 73 | 20 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 69 |
+| 3 days | 10 days | 71 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-12 | 1 |
-| 2026-11-30 | 1 |
 | 2026-12-01 | 3 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 2 |
@@ -29,27 +27,29 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 49% |
-| String | 21 | 23% |
-| Two Pointers | 19 | 21% |
-| Math | 18 | 20% |
+| Array | 47 | 50% |
+| String | 21 | 22% |
+| Math | 19 | 20% |
+| Two Pointers | 19 | 20% |
 | Database | 17 | 18% |
 | Hash Table | 16 | 17% |
 | Sorting | 13 | 14% |
-| Dynamic Programming | 7 | 8% |
-| Simulation | 7 | 8% |
-| Binary Search | 6 | 7% |
+| Simulation | 8 | 9% |
+| Dynamic Programming | 7 | 7% |
+| Binary Search | 6 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 45 |
+| [Array](Topics/array/) | 47 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 18 |
+| [Math](Topics/math/) | 19 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -75,10 +75,10 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 7 |
+| [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 13 |
-| [Stack](Topics/stack/) | 3 |
+| [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
