@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-20T06:44:22.390Z",
+  "updatedAt": "2026-12-21T04:03:27.857Z",
   "problems": [
     {
       "frontendId": "20",
@@ -92,6 +92,26 @@
           "path": "0155-min-stack/0155-min-stack.py",
           "sha": "45f2236becdebe0c94e41fb141c1fdefc22f3184",
           "lastSyncedAt": "2026-12-19T03:53:29.114Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "problemName": "0682-baseball-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "0682-baseball-game/",
+      "readmePath": "0682-baseball-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0682-baseball-game.py",
+          "path": "0682-baseball-game/0682-baseball-game.py",
+          "sha": "38e1f2bdcb775b3ecca47a7e32820ec0e9ef5b79",
+          "lastSyncedAt": "2026-12-21T04:03:27.857Z"
         }
       ]
     }
