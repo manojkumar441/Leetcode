@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T06:44:22.390Z",
+  "updatedAt": "2026-12-21T04:03:27.857Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.py",
           "sha": "59f757740340347dadd917bf92cf3e32326c265b",
           "lastSyncedAt": "2026-12-15T07:26:10.727Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "problemName": "0682-baseball-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+      "folderPath": "0682-baseball-game/",
+      "readmePath": "0682-baseball-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0682-baseball-game.py",
+          "path": "0682-baseball-game/0682-baseball-game.py",
+          "sha": "38e1f2bdcb775b3ecca47a7e32820ec0e9ef5b79",
+          "lastSyncedAt": "2026-12-21T04:03:27.857Z"
         }
       ]
     },
